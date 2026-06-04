@@ -1,0 +1,73 @@
+{
+  "active_tickers": ["TICKER1", "TICKER2"],
+
+  "stocks": {
+    "TICKER1": {
+      "name": "Example Growth Company",
+
+      "zones": {
+        "trim":         150,
+        "hold":         120,
+        "good_entry":   105,
+        "elite_buy":     88,
+        "generational":  70
+      },
+
+      "key_supports": [
+        { "price": 105, "label": "GOOD ENTRY" },
+        { "price":  95, "label": "Prior consolidation" },
+        { "price":  88, "label": "ELITE BUY" }
+      ],
+
+      "key_resistances": [
+        { "price": 120, "label": "HOLD" },
+        { "price": 135, "label": "Prior high" },
+        { "price": 150, "label": "TRIM" }
+      ],
+
+      "thesis": [
+        { "label": "Revenue growth >20% YoY", "status": "green" },
+        { "label": "Operating margin expanding", "status": "green" },
+        { "label": "Key risk: macro slowdown", "status": "yellow" }
+      ],
+
+      "next_catalyst": "Earnings Q2 2026",
+      "tier": 2,
+      "notes": "Example high-growth infrastructure stock. DCF weight 15%, analyst weight 85%."
+    },
+
+    "TICKER2": {
+      "name": "Example Mature Company",
+
+      "zones": {
+        "trim":         80,
+        "hold":         65,
+        "good_entry":   58,
+        "elite_buy":    48,
+        "generational": 38
+      },
+
+      "key_supports": [
+        { "price":  58, "label": "GOOD ENTRY" },
+        { "price":  52, "label": "200 MA" },
+        { "price":  48, "label": "ELITE BUY" }
+      ],
+
+      "key_resistances": [
+        { "price":  65, "label": "HOLD" },
+        { "price":  72, "label": "Prior high" },
+        { "price":  80, "label": "TRIM" }
+      ],
+
+      "thesis": [
+        { "label": "Free cash flow yield >5%", "status": "green" },
+        { "label": "Dividend coverage ratio healthy", "status": "green" },
+        { "label": "Competition pressure on margins", "status": "yellow" }
+      ],
+
+      "next_catalyst": "Earnings Q2 2026",
+      "tier": 4,
+      "notes": "Example mature/defensive stock. DCF weight 40%, analyst weight 60%."
+    }
+  }
+}

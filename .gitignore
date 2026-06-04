@@ -1,0 +1,46 @@
+# ── Generated Excel outputs ───────────────────────────────────────────────────
+# Each build_dcf.py script writes an .xlsx file into its ticker folder.
+# These are outputs, not source — regenerate by running the scripts.
+*.xlsx
+*.xls
+
+# ── Generated report outputs ──────────────────────────────────────────────────
+# Options model writes signal charts (.png), backtest results (.csv/.html),
+# and forward test logs (.csv) here. Excluded to keep the repo lightweight.
+OPTIONS_MODEL/reports/
+
+# ── Third-party downloaded repos ─────────────────────────────────────────────
+# These are plugin libraries / skill packs cloned locally for reference.
+# They are not original work and should not be part of the portfolio repo.
+claude-trading-skills-main-2/
+financial-services-plugins-main/
+trading_skills-main/
+
+# ── Ignored tickers ───────────────────────────────────────────────────────────
+# Stocks moved to the ignore list (e.g. WMT) that are excluded from daily scans.
+Ignore/
+
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ── Environment / secrets ─────────────────────────────────────────────────────
+# If you add paid data sources (e.g. polygon.io, Unusual Whales, CBOE LiveVol),
+# store API keys in .env and load via python-dotenv. Never commit .env.
+.env
+.env.local
+.env.*
+
+# ── macOS system files ────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── Editor / IDE ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo

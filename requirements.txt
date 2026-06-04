@@ -1,0 +1,21 @@
+# Core data
+yfinance>=0.2.40       # market data: OHLCV, options chains, earnings calendar, fast_info
+pandas>=2.0.0          # DataFrames for signal computation and backtest walks
+numpy>=1.26.0          # vectorized math (BSM gamma, IV rank, rolling stats)
+requests>=2.31.0       # CFTC COT API (free public endpoint, no key required)
+
+# Statistical / quant
+scipy>=1.12.0          # norm.pdf for Black-Scholes-Merton gamma and delta calculations
+
+# Dashboard
+flask>=3.0.0           # lightweight REST backend that serves the live dashboard
+
+# Excel model generation
+openpyxl>=3.1.0        # builds multi-tab DCF workbooks with formulas, styles, and comments
+
+# Charting (options model signal charts)
+matplotlib>=3.8.0      # signal overlays: price, MACD, RSI, volume
+mplfinance>=0.12.10    # candlestick charts with indicator subplots
+
+# Environment / secrets (install if adding paid data sources)
+# python-dotenv>=1.0.0  # load API keys from .env — uncomment when needed
