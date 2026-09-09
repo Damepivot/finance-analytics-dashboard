@@ -20,6 +20,45 @@ trading_skills-main/
 # Stocks moved to the ignore list (e.g. WMT) that are excluded from daily scans.
 Ignore/
 
+# ── Personal trading config ───────────────────────────────────────────────────
+# stocks_config.json contains personal entry zones and thesis notes.
+# Copy stocks_config.example.json to stocks_config.json and fill in your own levels.
+dashboard/stocks_config.json
+
+# ── Personal analysis documents ───────────────────────────────────────────────
+# Per-ticker markdown files (earnings updates, buying entries) contain personal
+# price targets and position sizing. Code is public; specific levels are not.
+AMZN/*.md
+DRAM/*.md
+GDX/*.md
+GOOGL/*.md
+HOOD/*.md
+LITE/*.md
+META/*.md
+NFLX/*.md
+NOW/*.md
+NVIDIA/*.md
+OKLO/*.md
+QQQ/*.md
+SMH/*.md
+SPY/*.md
+AAPL/*.md
+AU/*.md
+CIBR/*.md
+FXI/*.md
+IONQ/*.md
+JD/*.md
+MRVL/*.md
+MSFT/*.md
+MU/*.md
+TCEHY/*.md
+TSM/*.md
+ZETA/*.md
+
+# ── Trained model binaries ────────────────────────────────────────────────────
+*.pkl
+model_results.txt
+
 # ── Python cache ──────────────────────────────────────────────────────────────
 __pycache__/
 *.pyc
